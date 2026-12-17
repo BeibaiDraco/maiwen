@@ -89,3 +89,5 @@ The workflow develops research plans. Planning includes permitted data inspectio
 **[Maieusis](https://github.com/BeibaiDraco/maieusis) is Maiwen's predecessor.** It introduced the central idea of learning how successful papers form questions and developing those questions against real datasets. Maiwen carries that purpose into a plugin that works within Codex and Claude Code. Read [Method and lineage](docs/METHOD.md) for the scientific rationale and design history.
 
 [Support](SUPPORT.md) · [Data and privacy](PRIVACY.md) · [Citation](CITATION.cff) · [License](LICENSE)
+
+<sub>This work was supported in part by The Kavli Foundation’s 2025 NeuroData Discovery Award (NDD2025-0000000040).</sub>
